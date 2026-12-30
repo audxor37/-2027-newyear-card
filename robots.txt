@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://audxor37.github.io/-2027-newyear-card/sitemap.xml
