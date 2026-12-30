@@ -249,7 +249,7 @@ mini-app create mini-apps/newyear-2027-card/index.html --icon 🧧
 
 ### 자주 쓰는 검증 포인트
 
-- `?t=wealth-hongmae&a=31312&d=2026-12-30&n=명택&th=hongmae` 처럼 **공유 링크를 직접 열어** 결과가 바로 뜨는지
+- `?t=wealth-hongmae&a=31312&d=2026-12-30&n=행운아&th=hongmae` 처럼 **공유 링크를 직접 열어** 결과가 바로 뜨는지
 - 결과 화면에서 **테마 4종 전환 → PNG 저장 → 결과 복사** 후 클립보드에 링크 포함 문구가 들어갔는지
 - `config.js` 에서 `adMode: 'preview'` 로 바꿔 인트로 1 + 결과 2개의 점선 자리 확인
 - 모바일(390px)·와이드(1280px)·다크 모드에서 가로 스크롤이 없는지
